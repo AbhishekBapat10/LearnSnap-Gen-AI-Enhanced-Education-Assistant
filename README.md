@@ -1,1 +1,1 @@
-# BE_DIV_A_MAJOR_24-25
+LearnSnap Geni AI Education Assistant
